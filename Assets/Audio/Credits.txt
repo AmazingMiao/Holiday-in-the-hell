@@ -1,0 +1,129 @@
+PsyDuck sound credits
+
+Sound effects are built from recordings on Freesound (https://freesound.org).
+Recordings under CC BY must be credited; CC0 recordings are listed as a courtesy.
+
+"Lava loop.wav" by Audionautics, CC BY 3.0, https://freesound.org/people/Audionautics/sounds/133901/
+    used in AMB_Lava_Loop
+"Ropeswoosh 3.wav" by Benboncan, CC BY 4.0, https://freesound.org/people/Benboncan/sounds/77938/
+    used in SFX_Chain_SwingLoop, SFX_Imp_Escape, SFX_Teethy_Throw
+"Large Anvil & Steel Hammer 2.wav" by Benboncan, CC BY 4.0, https://freesound.org/people/Benboncan/sounds/103630/
+    used in SFX_End_HammerFinal, SFX_End_ScoreSlam
+"Boot & spurs.wav" by CGEffex, CC BY 4.0, https://freesound.org/people/CGEffex/sounds/98816/
+    used in SFX_Hunter_Step_Plates
+"Gong.wav" by drumuse, CC BY 4.0, https://freesound.org/people/drumuse/sounds/51837/
+    used in SFX_End_HammerFinal
+"Footsteps, Concrete, A.wav" by InspectorJ, CC BY 4.0, https://freesound.org/people/InspectorJ/sounds/336598/
+    used in SFX_Imp_Step_Plates
+"Gunshot, Distant, A.wav" by InspectorJ, CC BY 4.0, https://freesound.org/people/InspectorJ/sounds/417345/
+    used in SFX_Revolver_Fire
+"slide_whistle_up_fast_01.wav" by joedeshon, CC BY 4.0, https://freesound.org/people/joedeshon/sounds/79678/
+    used in SFX_Imp_Escape, SFX_Soul_Return
+"Bullet_Impact_3" by toxicwafflezz, CC BY 3.0, https://freesound.org/people/toxicwafflezz/sounds/150839/
+    used in SFX_Revolver_Impact
+"Heavy Metal Thud on Ground" by 7of9Designs, CC0 1.0, https://freesound.org/people/7of9Designs/sounds/640204/
+    used in SFX_End_ChainPierce, SFX_End_HammerFinal, SFX_End_HammerHit, SFX_End_ScoreSlam, SFX_Teethy_Land
+"Basic Metal Clang Free" by AardsReal, CC0 1.0, https://freesound.org/people/AardsReal/sounds/842171/
+    used in SFX_Teethy_Hop
+"MudSquelch.wav" by ahill86, CC0 1.0, https://freesound.org/people/ahill86/sounds/207142/
+    used in SFX_Hunter_Step_BloodMud, SFX_Imp_Step_BloodMud
+"footsteps-mockup02.flac" by Aiyumi, CC0 1.0, https://freesound.org/people/Aiyumi/sounds/244472/
+    used in SFX_Imp_Step_Ash, SFX_Imp_Step_BloodMud, SFX_Imp_Step_Gravel, SFX_Imp_Step_Plates, SFX_Imp_Step_Scorched
+"Mocking Laughter" by Apheo, CC0 1.0, https://freesound.org/people/Apheo/sounds/382906/
+    used in SFX_Imp_Escape
+"Saber humming.wav" by arnaljl, CC0 1.0, https://freesound.org/people/arnaljl/sounds/67878/
+    used in AMB_Obelisk_Loop
+"Glass and chrystal ping ding" by bozerikje, CC0 1.0, https://freesound.org/people/bozerikje/sounds/478038/
+    used in SFX_Soul_Burst
+"Gremlin laugh" by Breviceps, CC0 1.0, https://freesound.org/people/Breviceps/sounds/444495/
+    used in AMB_Distant_Giggle, SFX_Imp_Escape, SFX_Imp_Idle
+"Cartoon - Uh-Oh!" by Breviceps, CC0 1.0, https://freesound.org/people/Breviceps/sounds/445964/
+    used in SFX_Imp_Alert
+"Video Game SFX - 16-Bit Ghost Cry" by Breviceps, CC0 1.0, https://freesound.org/people/Breviceps/sounds/453000/
+    used in SFX_Soul_Burst
+"HEAVY BAG DROP DIRT.wav" by burbujafilms, CC0 1.0, https://freesound.org/people/burbujafilms/sounds/392008/
+    used in SFX_Teethy_Hop
+"glass-shattering_05.ogg" by C_Rogers, CC0 1.0, https://freesound.org/people/C_Rogers/sounds/203377/
+    used in SFX_Soul_Shatter
+"R19-19-Slow Footsteps Deep Dirt.wav" by craigsmith, CC0 1.0, https://freesound.org/people/craigsmith/sounds/480668/
+    used in SFX_Hunter_Step_Ash, SFX_Imp_Step_Ash
+"Chains.wav" by cribbler, CC0 1.0, https://freesound.org/people/cribbler/sounds/370877/
+    used in SFX_Teethy_Throw
+"tree_creak_04.wav" by Department64, CC0 1.0, https://freesound.org/people/Department64/sounds/95262/
+    used in AMB_Tree_Creak
+"Farts.wav" by DiArchangeli, CC0 1.0, https://freesound.org/people/DiArchangeli/sounds/195146/
+    used in SFX_Imp_Taunt
+"Crows Cawing" by giddster, CC0 1.0, https://freesound.org/people/giddster/sounds/437345/
+    used in AMB_Hell_Raven
+"Campfire 02" by HECKFRICKER, CC0 1.0, https://freesound.org/people/HECKFRICKER/sounds/729396/
+    used in AMB_Brazier_Loop
+"fire-whoosh.wav" by hnhnh, CC0 1.0, https://freesound.org/people/hnhnh/sounds/244926/
+    used in SFX_Imp_Escape
+"Ice break" by humanoide9000, CC0 1.0, https://freesound.org/people/humanoide9000/sounds/329744/
+    used in SFX_Soul_Shatter
+"Cartoon giggle laugh high pitch" by JohnsonBrandEditing, CC0 1.0, https://freesound.org/people/JohnsonBrandEditing/sounds/243378/
+    used in SFX_Imp_Escape, SFX_Imp_Idle, SFX_Imp_Taunt
+"44_black_powder.wav" by Jon285, CC0 1.0, https://freesound.org/people/Jon285/sounds/34708/
+    used in SFX_Revolver_Fire
+"Leather Jacket Wooshes" by jtnewlin13, CC0 1.0, https://freesound.org/people/jtnewlin13/sounds/349863/
+    used in SFX_Hunter_Jump
+"Baseball Into Glove.aif" by keus92, CC0 1.0, https://freesound.org/people/keus92/sounds/432502/
+    used in SFX_Hunter_Catch
+"Dark Cave Drone" by Kinoton, CC0 1.0, https://freesound.org/people/Kinoton/sounds/421826/
+    used in AMB_Hell_Bed
+"Deep Whoosh #6" by Kinoton, CC0 1.0, https://freesound.org/people/Kinoton/sounds/558826/
+    used in SFX_Chain_SwingStart
+"Chain pulley 750kg - Chain pull" by ldezem, CC0 1.0, https://freesound.org/people/ldezem/sounds/386174/
+    used in SFX_Chain_Unspool
+"Padlock Chain Lock Unlock" by leonelmail, CC0 1.0, https://freesound.org/people/leonelmail/sounds/330635/
+    used in SFX_UI_Click
+"footsteps snow crunchy close.wav" by lwdickens, CC0 1.0, https://freesound.org/people/lwdickens/sounds/261222/
+    used in SFX_Hunter_Step_Scorched, SFX_Imp_Step_Scorched
+"Chihuahuas Fight/Growl" by Mewsel, CC0 1.0, https://freesound.org/people/Mewsel/sounds/208032/
+    used in SFX_Teethy_Idle
+"Anvil Hit 2" by michorvath, CC0 1.0, https://freesound.org/people/michorvath/sounds/270588/
+    used in SFX_End_HammerHit
+"cartoon_wink_magic_sparkle.wav" by MLaudio, CC0 1.0, https://freesound.org/people/MLaudio/sounds/511485/
+    used in SFX_Soul_Return
+"chain" by nettimato, CC0 1.0, https://freesound.org/people/nettimato/sounds/387240/
+    used in SFX_Chain_SwingLoop, SFX_Chain_SwingStart, SFX_Hunter_Catch
+"Footsteps_Boots_Gritty_Ground_(Gravel).wav" by Nox_Sound, CC0 1.0, https://freesound.org/people/Nox_Sound/sounds/530589/
+    used in SFX_Hunter_Step_Gravel, SFX_Imp_Step_Gravel
+"Weapon_Revolver_Hammer_Mono.wav" by Nox_Sound, CC0 1.0, https://freesound.org/people/Nox_Sound/sounds/540065/
+    used in SFX_Revolver_Cock
+"Footsteps_Mountain_Boots_Gravel_Mono.wav" by Nox_Sound, CC0 1.0, https://freesound.org/people/Nox_Sound/sounds/556002/
+    used in SFX_Hunter_Jump, SFX_Hunter_Land
+"Poof of Smoke" by Planman, CC0 1.0, https://freesound.org/people/Planman/sounds/208111/
+    used in SFX_Imp_Escape
+"Whosh - Reversed/Reverbed breath" by PrdiChlp, CC0 1.0, https://freesound.org/people/PrdiChlp/sounds/181889/
+    used in SFX_Soul_Return
+"Imp Laugh" by scorpion67890, CC0 1.0, https://freesound.org/people/scorpion67890/sounds/205751/
+    used in SFX_Imp_Idle
+"Single Action Revolver Cylinder Spinning.wav" by shelbyshark, CC0 1.0, https://freesound.org/people/shelbyshark/sounds/501560/
+    used in SFX_Revolver_Decock
+"Backwards Whoosh" by SlavicMagic, CC0 1.0, https://freesound.org/people/SlavicMagic/sounds/446010/
+    used in SFX_End_ChainPierce
+"Creature Gibberish Language\Dialogue - Monster\Alien" by SnowFightStudios, CC0 1.0, https://freesound.org/people/SnowFightStudios/sounds/669913/
+    used in SFX_Imp_Idle
+"clunk.wav" by spukkin, CC0 1.0, https://freesound.org/people/spukkin/sounds/70879/
+    used in SFX_End_HammerDud
+"horn_fail_wahwah_2.wav" by TaranP, CC0 1.0, https://freesound.org/people/TaranP/sounds/362205/
+    used in SFX_End_HammerDud
+"Bear Trap" by ThePriest909, CC0 1.0, https://freesound.org/people/ThePriest909/sounds/278203/
+    used in SFX_End_ChainPierce
+"Cartoon Scream 1.wav" by tonsil5, CC0 1.0, https://freesound.org/people/tonsil5/sounds/416840/
+    used in SFX_Imp_Scared
+"Altenthann – Isolated Bavarian Church Bell at Distance (300 m, Open Window, Post‑Rain Ambience) - 260224_002" by TSP-Talk, CC0 1.0, https://freesound.org/people/TSP-Talk/sounds/846302/
+    used in AMB_Distant_Bell
+"Glass Break" by unfa, CC0 1.0, https://freesound.org/people/unfa/sounds/221528/
+    used in SFX_Soul_Burst
+"Short Male Pain Sounds (kinda silly)" by unfa, CC0 1.0, https://freesound.org/people/unfa/sounds/588557/
+    used in SFX_Imp_Yelp
+"digital wildfire" by vekoN, CC0 1.0, https://freesound.org/people/vekoN/sounds/537530/
+    used in AMB_Hell_Bed
+"Chains - heavy" by Vrymaa, CC0 1.0, https://freesound.org/people/Vrymaa/sounds/734608/
+    used in SFX_End_ChainPierce, SFX_End_HammerFinal, SFX_End_ScoreSlam, SFX_Teethy_Land
+"Sword Unsheathed.wav" by XfiXy8, CC0 1.0, https://freesound.org/people/XfiXy8/sounds/467291/
+    used in SFX_UI_LockOn
+"Fire Burst Flash" by Za-Games, CC0 1.0, https://freesound.org/people/Za-Games/sounds/539972/
+    used in SFX_Imp_Escape
